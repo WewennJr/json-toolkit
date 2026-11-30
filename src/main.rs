@@ -10,5 +10,5 @@ fn main() {
         ),
     ]);
 
-    println!("{:#?}", v);
+    println!("{}", v.to_json());
 }
