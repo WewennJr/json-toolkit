@@ -11,4 +11,5 @@ fn main() {
     ]);
 
     println!("{}", v.to_json());
+    println!("{}", v.to_json_pretty(2));
 }

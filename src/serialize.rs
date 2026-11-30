@@ -23,7 +23,7 @@ impl JsonValue {
     }
 }
 
-fn format_number(n: f64) -> String {
+pub(crate) fn format_number(n: f64) -> String {
     if n.fract() == 0.0 && n.abs() < 1e15 {
         (n as i64).to_string()
     } else {
@@ -31,7 +31,7 @@ fn format_number(n: f64) -> String {
     }
 }
 
-fn escape_string(s: &str) -> String {
+pub(crate) fn escape_string(s: &str) -> String {
     let mut out = String::with_capacity(s.len() + 2);
     out.push('"');
     for c in s.chars() {
